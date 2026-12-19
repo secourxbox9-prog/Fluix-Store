@@ -4,14 +4,14 @@
     {
       "name": "Fluix Vidéo Premium",
       "category": "Applications",
-      "version": "2026.12.20.1",
+      "version": "2026.12.21",
       "pkg": "com.fluix.videopremium",
-      "code": 8,
-      "size": 2844855,
-      "hash": "aa254ffa11ce5169c7f11de6ed5885d1b9c3f2f7b0cdc42b715b6dc167c716f6",
+      "code": 9,
+      "size": 3766516,
+      "hash": "c23203a9bc05b9f167d66070ff806d46a2c79c0340dc75afb008473b012bf8d4",
       "description": "Retrouve tes vidéos et le catalogue Fluix sur ton appareil Android.",
-      "notes": "",
-      "asset": "Fluix-Video-Premium-2026.12.20.1.apk"
+      "notes": "Patch",
+      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/fluix-com.fluix.videopremium-9-1797716788402\/app.apk"
     },
     {
       "name": "NeonRush",

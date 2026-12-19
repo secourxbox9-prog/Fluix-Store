@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "apps": [
+    {
+      "name": "Fluix Vidéo Premium",
+      "category": "Applications",
+      "version": "2026.12.20.1",
+      "pkg": "com.fluix.videopremium",
+      "code": 8,
+      "size": 2844855,
+      "hash": "aa254ffa11ce5169c7f11de6ed5885d1b9c3f2f7b0cdc42b715b6dc167c716f6",
+      "description": "Retrouve tes vidéos et le catalogue Fluix sur ton appareil Android.",
+      "notes": "",
+      "asset": "Fluix-Video-Premium-2026.12.20.1.apk"
+    },
+    {
+      "name": "NeonRush",
+      "category": "Jeux",
+      "version": "1.9.3",
+      "pkg": "fr.fluix.neonplus.studio",
+      "code": 19,
+      "size": 139280058,
+      "hash": "820e159a68746faa42df585478b90d1482ddfe5eb8126ad3bcb7628d8b4295f5",
+      "description": "Un runner arcade dans un univers néon : cours, esquive les obstacles, collecte des pièces et bats ton record.",
+      "notes": "",
+      "asset": "NeonRush-1.9.3.apk"
+    }
+  ]
+}

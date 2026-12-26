@@ -11,19 +11,20 @@
       "hash": "c23203a9bc05b9f167d66070ff806d46a2c79c0340dc75afb008473b012bf8d4",
       "description": "Retrouve tes vidéos et le catalogue Fluix sur ton appareil Android.",
       "notes": "Patch",
-      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/fluix-com.fluix.videopremium-9-1797716788402\/app.apk"
+      "url": "https://github.com/secourxbox9-prog/Fluix-Store/releases/download/fluix-com.fluix.videopremium-9-1797716788402/app.apk"
     },
     {
       "name": "NeonRush",
       "category": "Jeux",
-      "version": "1.9.3",
+      "version": "1.9.4",
       "pkg": "fr.fluix.neonplus.studio",
-      "code": 19,
-      "size": 139280058,
-      "hash": "820e159a68746faa42df585478b90d1482ddfe5eb8126ad3bcb7628d8b4295f5",
+      "code": 20,
+      "size": 139282034,
+      "hash": "d917180c1b62b354b0049a5da2d8237c602c70f354080de6d51e76172041ff8a",
       "description": "Un runner arcade dans un univers néon : cours, esquive les obstacles, collecte des pièces et bats ton record.",
       "notes": "",
-      "asset": "NeonRush-1.9.3.apk"
+      "asset": "NeonRush-1.9.4.apk",
+      "url": "https://github.com/secourxbox9-prog/Fluix-Store/releases/download/neonrush-1.9.4/NeonRush-1.9.4.apk"
     }
   ]
 }

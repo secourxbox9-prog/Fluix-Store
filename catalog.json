@@ -11,7 +11,8 @@
       "hash": "65e39d27a2761662415a0fd7fcaecfbf8530eaeeab4002cd0ebaf3d5db3abf9e",
       "description": "Nouvelle mise à jour de Fluix Store.",
       "notes": "Corrections de bugs, interface modernisée, badges animés, icône de Fluix Home et onglet Mises à jour.",
-      "url": "https://github.com/secourxbox9-prog/Fluix-Store/releases/download/fluix-store-1.4/Fluix-Store-1.4.apk"
+      "new": false,
+      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/fluix-store-1.4\/Fluix-Store-1.4.apk"
     },
     {
       "name": "Fluix Home",
@@ -23,7 +24,8 @@
       "hash": "4c53fb1dcc27fa3713d58de4d26e29c5fd007bfe035536f6b43f0e1e1a2366f3",
       "description": "Nouveau\nPersonnalise ton écran d’accueil Android avec Fluix Home.",
       "notes": "Première disponibilité sur Fluix Store.",
-      "url": "https://github.com/secourxbox9-prog/Fluix-Store/releases/download/fluix-home-1.1/Fluix-Home.apk"
+      "new": true,
+      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/fluix-home-1.1\/Fluix-Home.apk"
     },
     {
       "name": "Fluix Vidéo Premium",
@@ -35,7 +37,8 @@
       "hash": "c23203a9bc05b9f167d66070ff806d46a2c79c0340dc75afb008473b012bf8d4",
       "description": "Retrouve tes vidéos et le catalogue Fluix sur ton appareil Android.",
       "notes": "Patch",
-      "url": "https://github.com/secourxbox9-prog/Fluix-Store/releases/download/fluix-com.fluix.videopremium-9-1797716788402/app.apk"
+      "new": false,
+      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/fluix-com.fluix.videopremium-9-1797716788402\/app.apk"
     },
     {
       "name": "NeonRush",
@@ -47,8 +50,8 @@
       "hash": "d917180c1b62b354b0049a5da2d8237c602c70f354080de6d51e76172041ff8a",
       "description": "Un runner arcade dans un univers néon : cours, esquive les obstacles, collecte des pièces et bats ton record.",
       "notes": "",
-      "asset": "NeonRush-1.9.4.apk",
-      "url": "https://github.com/secourxbox9-prog/Fluix-Store/releases/download/neonrush-1.9.4/NeonRush-1.9.4.apk"
+      "new": false,
+      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/neonrush-1.9.4\/NeonRush-1.9.4.apk"
     }
   ]
 }

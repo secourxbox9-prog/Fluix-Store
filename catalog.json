@@ -4,15 +4,16 @@
     {
       "name": "Fluix Store",
       "category": "Applications",
-      "version": "1.4",
+      "version": "1.4.1",
       "pkg": "fr.fluix.store",
-      "code": 6,
-      "size": 142172276,
-      "hash": "65e39d27a2761662415a0fd7fcaecfbf8530eaeeab4002cd0ebaf3d5db3abf9e",
+      "code": 7,
+      "size": 48468,
+      "hash": "93550ab7b3b034d0e5f75a62336386860c786fae56ee9928804511bd6b415b46",
       "description": "Nouvelle mise à jour de Fluix Store.",
-      "notes": "Corrections de bugs, interface modernisée, badges animés, icône de Fluix Home et onglet Mises à jour.",
+      "notes": "Correction des bug",
       "new": false,
-      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/fluix-store-1.4\/Fluix-Store-1.4.apk"
+      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/fluix-fr.fluix.store-7-1798461142183\/app.apk",
+      "signers": "5a21e0ca35de7fe1fd8e63cc12f3c5f4707da6a2bc730e0af39f3850c0b640eb"
     },
     {
       "name": "Fluix Home",

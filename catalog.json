@@ -2,6 +2,18 @@
   "schema": 1,
   "apps": [
     {
+      "name": "Fluix Home",
+      "category": "Applications",
+      "version": "1.1",
+      "pkg": "fr.fluix.home",
+      "code": 2,
+      "size": 20232,
+      "hash": "4c53fb1dcc27fa3713d58de4d26e29c5fd007bfe035536f6b43f0e1e1a2366f3",
+      "description": "Nouveau\nPersonnalise ton écran d’accueil Android avec Fluix Home.",
+      "notes": "Première disponibilité sur Fluix Store.",
+      "url": "https://github.com/secourxbox9-prog/Fluix-Store/releases/download/fluix-home-1.1/Fluix-Home.apk"
+    },
+    {
       "name": "Fluix Vidéo Premium",
       "category": "Applications",
       "version": "2026.12.21",

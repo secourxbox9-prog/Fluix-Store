@@ -45,15 +45,17 @@
     {
       "name": "NeonRush",
       "category": "Jeux",
-      "version": "1.9.4",
+      "version": "1.10",
       "pkg": "fr.fluix.neonplus.studio",
-      "code": 20,
-      "size": 139282034,
-      "hash": "d917180c1b62b354b0049a5da2d8237c602c70f354080de6d51e76172041ff8a",
+      "code": 44,
+      "size": 170072689,
+      "hash": "b1351c3ca5d2b2965b8245de596e64fe01ecafdcbf9cac7a2acdfbff8864c795",
       "description": "Un runner arcade dans un univers néon : cours, esquive les obstacles, collecte des pièces et bats ton record.",
       "notes": "",
       "new": false,
-      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/neonrush-1.9.4\/NeonRush-1.9.4.apk"
+      "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/fluix-fr.fluix.neonplus.studio-44-1798628562705\/app.apk",
+      "signers": "b139b2df97628be272e4986f18dec310fddbaeaed81641a9deac118feca9b329",
+      "updateType": "standard"
     }
   ]
 }

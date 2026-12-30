@@ -55,7 +55,7 @@
       "new": false,
       "url": "https:\/\/github.com\/secourxbox9-prog\/Fluix-Store\/releases\/download\/fluix-fr.fluix.neonplus.studio-44-1798628562705\/app.apk",
       "signers": "b139b2df97628be272e4986f18dec310fddbaeaed81641a9deac118feca9b329",
-      "updateType": "standard"
+      "updateType": "major"
     }
   ]
 }
